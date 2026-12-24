@@ -16,6 +16,7 @@ The analysis was implemented in Python using `pandas`, `scipy`, and `matplotlib`
 4. **Visualization (`plots.py`):** Generated a high-resolution Volcano Plot highlighting differentially methylated loci.
 
 ## 3. Key Findings
+![Volcano Plot of DNA Methylation in PTSD](volcano_plot.png)
 
 ### Top Differentially Methylated Genes
 

@@ -34,7 +34,7 @@ The analysis was implemented in Python using `pandas`, `scipy`, and `matplotlib`
 
 From a medical perspective, the top differentially methylated genes cluster into three interconnected physiological axes:
 
-* **Neuro-Immune & Inflammatory Activation (`IL12RB2`, `CLEC5A`, `ITGB7`):** Significant hypomethylation of `IL12RB2` (Interleukin-12 receptor subunit beta-2) and `CLEC5A` suggests heightened pro-inflammatory signaling and Th1 immune activation in trauma-affected individuals, providing a molecular mechanism for stress-induced immune dysregulation.
+* **Neuro-Immune & Inflammatory Activation (`IL12RB2`, `CLEC5A`, `ITGB7`):** Significant hypomethylation of `IL12RB2` (interleukin-12 receptor subunit beta-2) and `CLEC5A` suggests heightened pro-inflammatory signaling and Th1 immune activation, whereas hypermethylation of `ITGB7` (integrin subunit beta-7) points to altered lymphocyte migration and mucosal immune regulation in trauma-affected individuals.
 * **Sensory & Peripheral Nerve Integrity (`MRGPRX3`, `PRX`, `NMNAT2`):** Alterations in `MRGPRX3` (linked to neuro-immune sensory crosstalk), `PRX` (Periaxin, essential for myelin maintenance), and `NMNAT2` (critical for axonal survival) highlight the interplay between chronic stress and neurobiological maintenance.
 * **Mitochondrial Energy Metabolism (`NDUFA7`):** Hypomethylation of `NDUFA7` (Complex I subunit) points toward altered cellular bioenergetics and oxidative stress adaptation under chronic psychological load.
 
